@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Muhammad Hamza Khan 👋
 
-<!--
-**hamza31202/hamza31202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer (Frontend-Focused) | React.js, Next.js & WordPress
 
-Here are some ideas to get you started:
+I build fast, responsive and search-friendly websites and web applications. I have delivered **50+ web projects** across real estate, SaaS and e-commerce, with a strong focus on clean user interfaces, performance and practical business results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇸🇪 **Relocating to Sweden in January 2027** and open to on-site, hybrid and remote developer opportunities.
+
+## What I do
+
+- Build modern frontends with **React.js and Next.js**
+- Develop and customise **WordPress** websites, mainly on the frontend
+- Connect frontends with **APIs and headless CMS** setups
+- Improve **Core Web Vitals, page performance and technical SEO**
+- Work on live website architecture and existing production codebases
+- Support full-stack features with **Node.js, PHP and API development**
+
+## Tech stack
+
+**Frontend:** React.js · Next.js · JavaScript · HTML · CSS · WordPress  
+**Backend & APIs:** Node.js · PHP · REST APIs · Headless CMS  
+**Focus areas:** Responsive UI · Web performance · Technical SEO · E-commerce · SaaS · Real estate websites  
+**Tools:** Git · GitHub · VS Code
+
+## Featured work
+
+- 🌐 **Portfolio:** [hamzakhan-com.netlify.app](https://hamzakhan-com.netlify.app/)
+- 💼 **LinkedIn:** [Muhammad Hamza Khan](https://www.linkedin.com/in/hamza-khan-fullstack-developer/)
+
+## Currently
+
+- Building a stronger public code portfolio here on GitHub
+- Focused on React.js, Next.js and modern frontend development
+- Preparing for developer opportunities in Sweden
+
+---
+
+Thanks for visiting my profile. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/hamza-khan-fullstack-developer/).
