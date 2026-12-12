@@ -25,7 +25,7 @@ I build fast, responsive and search-friendly websites and web applications. I ha
 **Frontend:** React.js · Next.js · JavaScript · HTML · CSS · WordPress  
 **Backend & APIs:** Node.js · PHP · REST APIs · Headless CMS  
 **Focus areas:** Responsive UI · Web performance · Technical SEO · E-commerce · SaaS · Real estate websites  
-**Tools:** Git · GitHub · VS Code · Cursor · Antigravity
+**Tools:** Git · GitHub · VS Code · Cursor · Antigravity · Netlify
 
 ## Featured work
 
