@@ -30,6 +30,7 @@ I build fast, responsive and search-friendly websites and web applications. I ha
 ## Featured work
 
 - 🏠 **Sweden Property Finder:** [Next.js real-estate search app](https://github.com/hamza31202/sweden-property-finder) — search, filters, favorites, mortgage calculator, SEO detail pages and API routes
+- 🛒 **Nordic Storefront:** [Next.js e-commerce storefront](https://github.com/hamza31202/nordic-storefront) — catalog, cart with VAT/shipping/promo logic, validated checkout and API routes
 - 🌐 **Portfolio:** [hamzakhan-com.netlify.app](https://hamzakhan-com.netlify.app/)
 - 💼 **LinkedIn:** [Muhammad Hamza Khan](https://www.linkedin.com/in/hamza-khan-fullstack-developer/)
 
