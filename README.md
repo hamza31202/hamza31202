@@ -6,6 +6,11 @@ I build fast, responsive and search-friendly websites and web applications. I ha
 
 🇸🇪 **Relocating to Sweden in January 2027** and open to on-site, hybrid and remote developer opportunities.
 
+## Experience
+
+- **Frontend Developer at PropertyGRID** — building real-estate web experiences
+- **Web Developer at Finewebs** — delivering client websites and web applications
+
 ## What I do
 
 - Build modern frontends with **React.js and Next.js**
